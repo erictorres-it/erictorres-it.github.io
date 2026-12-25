@@ -1,8 +1,8 @@
-# salteador-dotcom.github.io
+# erictorres-it.github.io
 
 Mi portfolio personal: una web de una sola página hecha a mano en HTML, CSS y JavaScript, sin frameworks ni dependencias.
 
-**Web:** https://salteador-dotcom.github.io
+**Web:** https://erictorres-it.github.io
 
 ## Qué incluye
 
